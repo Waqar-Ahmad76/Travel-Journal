@@ -1,0 +1,15 @@
+.title{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f55a5a;
+    width: 35rem;
+    height: 3.4rem;
+    color: #ffffff;
+}
+
+#globe{
+
+    margin-right: 0.4rem;
+}
