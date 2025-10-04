@@ -1,10 +1,13 @@
-
 import "./Entry.css";
-export default function Entry( props) {
+export default function Entry(props) {
   return (
     <article className="card">
       <div className="mainImage">
-        <img id="main-image" src={props.img.src} alt={props.img.alt} />
+        <img
+          id="main-image"
+          src={props.trip.img.src}
+          alt={props.trip.img.alt}
+        />
       </div>
 
       <div className="content">
@@ -23,16 +26,14 @@ export default function Entry( props) {
               fill="#F55A5A"
             />
           </svg>
-          <span className="country">{props.country}</span>
-          <span  id="googleMaps">
-            <a href={props.googleMapsLink}>view on Google maps</a>
+          <span className="country">{props.trip.country}</span>
+          <span id="googleMaps">
+            <a href={props.trip.googleMapsLink}>view on Google maps</a>
           </span>
         </div>
-        <h2 id="title">{props.title}</h2>
-        <p id="date">{props.dates}</p>
-        <p className="description">
-          {props.text}
-        </p>
+        <h2 id="title">{props.trip.title}</h2>
+        <p id="date">{props.trip.dates}</p>
+        <p className="description">{props.trip.text}</p>
       </div>
     </article>
   );
